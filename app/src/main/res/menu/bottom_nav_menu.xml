@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menu_maklumat"
+        android:icon="@drawable/ic_menuhome"
+        android:title="Maklumat" />
+    <item
+        android:id="@+id/menu_carian"
+        android:icon="@drawable/ic_baseline_search_24"
+        android:title="Carian" />
+    <item
+        android:id="@+id/menu_pemantau_produk"
+        android:icon="@drawable/ic_pemantau_produk"
+        android:title="Pemantau Produk" />
+</menu>

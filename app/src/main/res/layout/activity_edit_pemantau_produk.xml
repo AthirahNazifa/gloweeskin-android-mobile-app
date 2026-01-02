@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".activities.EditPemantauProduk">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar_editproduk"
+        android:layout_width="0dp"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/soft_purple"
+        android:minHeight="?attr/actionBarSize"
+        android:theme="?attr/actionBarTheme"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:titleTextAppearance="@style/ToolbarTitleStyle" />
+
+    <ImageButton
+        android:id="@+id/btn_back"
+        android:layout_width="53dp"
+        android:layout_height="67dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="8dp"
+        android:background="@android:color/transparent"
+        android:src="@drawable/ic_back_arrow"
+        app:layout_constraintBottom_toBottomOf="@id/toolbar_editproduk"
+        app:layout_constraintStart_toStartOf="@id/toolbar_editproduk"
+        app:layout_constraintTop_toTopOf="@id/toolbar_editproduk"
+        app:layout_constraintVertical_bias="0.5" />
+
+    <TextView
+        android:id="@+id/toolbar_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:fontFamily="serif"
+        android:gravity="center|center_horizontal"
+        android:text="Edit Produk"
+        android:textColor="@color/black"
+        android:textSize="24sp"
+        android:textStyle="normal"
+        app:layout_constraintBottom_toBottomOf="@+id/toolbar_editproduk"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/toolbar_editproduk">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="8dp">
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="20dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginEnd="20dp"
+                android:layout_marginBottom="20dp"
+                app:cardCornerRadius="30dp"
+                app:cardElevation="20dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:background="@drawable/upload_border"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+
+                    <ImageView
+                        android:id="@+id/updateImage"
+                        android:layout_width="match_parent"
+                        android:layout_height="200dp"
+                        android:layout_marginTop="10dp"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/uploading" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="20dp"
+                        android:text="Nama Produk"
+                        android:textColor="@color/purple"
+                        android:textSize="16sp" />
+
+                    <EditText
+                        android:id="@+id/update_namaproduk"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:background="@drawable/upload_border"
+                        android:gravity="start|center_vertical"
+                        android:hint="Masukkan nama produk"
+                        android:padding="16dp"
+                        android:textColor="@color/black" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="Jenama Produk"
+                        android:textColor="@color/purple"
+                        android:textSize="16sp" />
+
+                    <EditText
+                        android:id="@+id/update_jenama"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:background="@drawable/upload_border"
+                        android:gravity="start|center_vertical"
+                        android:hint="Masukkan jenama produk"
+                        android:padding="16dp"
+                        android:textColor="@color/black" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="Harga (RM)"
+                        android:textColor="@color/purple"
+                        android:textSize="16sp" />
+
+                    <EditText
+                        android:id="@+id/update_harga"
+                        android:hint="Masukkan harga"
+                        android:inputType="numberDecimal"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:background="@drawable/upload_border"
+                        android:gravity="start|center_vertical"
+                        android:padding="16dp"
+                        android:textColor="@color/black" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="Tarikh Luput"
+                        android:textColor="@color/purple"
+                        android:textSize="16sp" />
+
+                    <EditText
+                        android:id="@+id/update_tarikhluput"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:background="@drawable/upload_border"
+                        android:clickable="true"
+                        android:focusable="false"
+                        android:gravity="start|center_vertical"
+                        android:hint="Pilih tarikh"
+                        android:padding="16dp"
+                        android:textColor="@color/black" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="Tarikh Produk Dibuka"
+                        android:textColor="@color/purple"
+                        android:textSize="16sp" />
+
+                    <EditText
+                        android:id="@+id/update_tarikhbuka"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:background="@drawable/upload_border"
+                        android:clickable="true"
+                        android:focusable="false"
+                        android:gravity="start|center_vertical"
+                        android:hint="Pilih tarikh"
+                        android:padding="16dp"
+                        android:textColor="@color/black" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="Tempoh-Selepas-Dibuka (Bulan)"
+                        android:textColor="@color/purple"
+                        android:textSize="16sp" />
+
+                    <EditText
+                        android:id="@+id/update_tempoh"
+                        android:hint="Masukkan Tempoh (bulan)"
+                        android:inputType="number"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:background="@drawable/upload_border"
+                        android:gravity="start|center_vertical"
+                        android:padding="16dp"
+                        android:textColor="@color/black" />
+
+                    <Button
+                        android:id="@+id/btn_update"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:layout_marginTop="16dp"
+                        android:text="Simpan Produk"
+                        android:textSize="18sp"
+                        app:cornerRadius="20dp" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

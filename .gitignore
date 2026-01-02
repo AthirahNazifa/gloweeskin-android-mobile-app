@@ -1,0 +1,28 @@
+# IDE and Tooling
+.gradle
+/local.properties
+/.idea/
+*.iml
+*.iws
+.DS_Store
+
+# Build folders
+# Using **/build/ ensures that both the root build and app/build are ignored
+**/build/
+
+# Android Specific
+/captures
+.externalNativeBuild
+.cxx
+/lint
+
+# Signing files (NEVER upload these to GitHub)
+*.jks
+*.keystore
+*.pk8
+*.p12
+google-services.json
+
+# Temporary files
+*.swp
+*~

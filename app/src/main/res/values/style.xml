@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Define custom styles for Toolbar title and menu items -->
+    <style name="ToolbarTitleStyle" parent="TextAppearance.Widget.AppCompat.Toolbar.Title">
+        <item name="android:textSize">24dp</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="fontFamily">@font/bubblegum_sans</item>
+        <item name="android:textStyle"></item>
+
+
+        <!-- Add any other attributes you want to customize -->
+    </style>
+        <dimen name="recycler_item_spacing">8dp</dimen>
+    </resources>
+
+

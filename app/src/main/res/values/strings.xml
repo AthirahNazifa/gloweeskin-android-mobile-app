@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">GloweeSkin_A188816</string>
+    <string name="logmasuk">Log Masuk</string>
+    <string name="katalaluan">Kata Laluan</string>
+    <string name="emel">Emel</string>
+    <string name="daftarpengguna">Daftar</string>
+    <string name="click_to_login">Log masuk</string>
+    <string name="click_to_register">Daftar Pengguna</string>
+    <string name="logkeluar">Log Keluar</string>
+    <string name="nama">Nama</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+</resources>
